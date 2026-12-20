@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: Example load, replay and integrity check
+        run: |
+          scd2load --db ex.duckdb --config examples/customers.yaml apply examples/batch1.csv examples/batch2.csv
+          scd2load --db ex.duckdb --config examples/customers.yaml apply examples/batch2.csv
+          scd2load --db ex.duckdb --config examples/customers.yaml check
+          scd2load --db ex.duckdb --config examples/customers.yaml show C001
