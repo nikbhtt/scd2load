@@ -1,0 +1,10 @@
+op,customer_id,full_name,email,city,plan,change_ts,seq
+U,C001,Asha Rao,asha@example.com,Mumbai,pro,2026-12-01T10:00:00Z,7
+U,C001,Asha Rao,asha@example.com,Mumbai,pro,2026-12-01T10:00:00Z,7
+U,C002,Vikram Sen,vikram.sen@example.com,Delhi,pro,2026-11-05T15:00:00Z,8
+I,C003,Meera Iyer,meera.iyer@example.com,Bengaluru,pro,2026-12-03T09:00:00Z,9
+U,C004,Rahul Das,rahul@example.com,Kolkata,basic,2026-12-02T11:00:00Z,10
+I,C001,Asha Rao Kulkarni,asha@example.com,Mumbai,pro,2026-12-01T10:00:00Z,11
+U,C001,Asha Rao,asha@example.com,Pune,pro,2026-11-05T08:00:00Z,3
+U,C002,Vikram Sen,,Delhi,pro,not-a-date,12
+X,C005,Neha,neha@example.com,Jaipur,basic,2026-12-04T09:00:00Z,13

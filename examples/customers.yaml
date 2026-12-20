@@ -1,0 +1,7 @@
+table: dim_customer
+keys: [customer_id]
+tracked: [email, city, plan]
+type1: [full_name]          # spelling fixes overwrite all versions
+ts_column: change_ts
+op_column: op
+seq_column: seq
